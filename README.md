@@ -16,7 +16,8 @@ I'm an AI & Data Science student passionate about learning how technology and da
 
 **Programming Languages**
 - Python
-- C++ (Basic DSA)
+- C++
+- C
 
 **AI & Data Science**
 - NumPy
